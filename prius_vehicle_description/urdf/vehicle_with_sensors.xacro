@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<robot name="vehicle" xmlns:xacro="http://ros.org/wiki/xacro">
+  <!-- vehicle body (base_link) -->
+  <xacro:include filename="$(find prius_vehicle_description)/urdf/vehicle.xacro"/>
+  <!-- sensor kit attached to base_link -->
+  <xacro:include filename="$(find prius_sensor_kit_description)/urdf/sensors.xacro"/>
+</robot>
